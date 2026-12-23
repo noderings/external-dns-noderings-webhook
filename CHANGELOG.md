@@ -4,6 +4,13 @@ All notable changes to this project are documented in this file. The format foll
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.2](https://github.com/noderings/external-dns-noderings-webhook/compare/v0.1.1...v0.1.2) (2026-12-23)
+
+
+### Documentation
+
+* tidy README header and add links ([8202b40](https://github.com/noderings/external-dns-noderings-webhook/commit/8202b40205b48e36278e4b22046d75f35f2cb141))
+
 ## [0.1.1](https://github.com/noderings/external-dns-noderings-webhook/compare/v0.1.0...v0.1.1) (2026-11-29)
 
 
