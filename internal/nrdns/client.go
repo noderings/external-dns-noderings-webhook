@@ -309,7 +309,7 @@ func (c *Client) backoff(attempt int) time.Duration {
 	if d > maxBackoff || d <= 0 {
 		d = maxBackoff
 	}
-	return d/2 + time.Duration(rand.Int64N(int64(d)/2+1))
+	return d/2 + time.Duration(rand.Int64N(int64(d)/2+1)) //nolint:gosec // G404: retry jitter needs no cryptographic randomness
 }
 
 func sleep(ctx context.Context, d time.Duration) error {

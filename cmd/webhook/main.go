@@ -126,7 +126,7 @@ func serveHealth(ctx context.Context, addr string, ready *atomic.Bool, log *slog
 		_, _ = w.Write([]byte("ok"))
 	})
 	srv := &http.Server{Addr: addr, Handler: mux, ReadHeaderTimeout: 5 * time.Second}
-	go func() {
+	go func() { //nolint:gosec // G118: ctx is already done here, so shutdown needs a fresh context
 		<-ctx.Done()
 		shutdown, cancel := context.WithTimeout(context.Background(), 5*time.Second)
 		defer cancel()
